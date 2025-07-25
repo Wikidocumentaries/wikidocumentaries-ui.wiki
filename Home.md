@@ -1,4 +1,4 @@
-Welcome to the wikidocumentaries-ui wiki!
+# Welcome to the wikidocumentaries-ui wiki!
 
 Wikidocumentaries is a wiki for writing history for every historian: amateur historians, scholars and all citizens interested in history. Everyone can investigate the archives of cultural heritage from their own perspective, combine materials into narratives, enrich them with additional information and share with communities of their liking. Wikidocumentaries gives people a freedom to roam in history.
 
