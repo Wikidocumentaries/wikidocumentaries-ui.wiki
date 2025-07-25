@@ -6,7 +6,5 @@ Wikidocumentaries is a wiki for writing history for every historian: amateur his
 
 These pages display the design documentation. Follow [navigation](https://wikidocumentaries.wmcloud.org/wiki/Main_Page#Navigation) at the bottom of the page if you wish to follow or contribute to the project. Vote and propose features in the [feature poll](http://www.allourideas.org/wikidocumentaries)!
 
-Mockup
+# Mockup
 If the links don't work it's because it's an image! Scroll down to the bottom of the page for menu.
-
-Error creating thumbnail: Unable to save thumbnail to destination
