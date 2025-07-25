@@ -4,5 +4,6 @@ Wikidocumentaries is a wiki for writing history for every historian: amateur his
 
 It is based on the existing content in Wikimedia projects, which are complemented with smaller and lesser topics. Small places, all related people ever lived or happenings they were involved in. The project topics are limited by the scope of the project, micro history. Respecting privacy is very important.
 
-These pages currently display the production plans. Test drive [the demo](http://wikidocumentaries-demo.wmflabs.org/) that shows the features as they emerge. See the bottom of the page if you wish to follow or contribute to the project. Vote and propose features in the [feature poll](http://www.allourideas.org/wikidocumentaries)
+These pages currently display the production plans. Test drive [the demo](http://wikidocumentaries-demo.wmflabs.org/) that shows the features as they emerge. See the bottom of the page if you wish to follow or contribute to the project.
+
 <img alt="image" src="https://github.com/user-attachments/assets/1359b53d-ed3b-4513-8e48-5f537b409c16" />
