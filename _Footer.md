@@ -20,11 +20,10 @@
 </p><p><a rel="nofollow" class="external text" href="https://www.facebook.com/groups/wikidocumentaries/">Facebook group</a>
 </p><p><a rel="nofollow" class="external text" href="https://github.com/wikidocumentaries">GitHub repository</a>
 </p><p><a rel="nofollow" class="external text" href="https://translatewiki.net/wiki/Translating:Wikidocumentaries">Translation in TranslateWiki</a>
-</p><p>Wikidocumentaries Slack
 </p>
 </td>
-<td><a href="Setting up dev environment" title="Setting up dev environment">Setting up dev environment</a>
-<p><a href="Resources" title="Resources">Resources</a>
+<td><p><a href="Setting up dev environment" title="Setting up dev environment">Setting up dev environment</a>
+</p><p><a href="Resources" title="Resources">Resources</a>
 </p><p><a href="Translations" title="Translations">Translations</a>
 </p><p><a href="Languages" title="Languages">Languages</a>
 </p><p><a href="Using_Wikibase" title="Using Wikibase">Using Wikibase</a>
