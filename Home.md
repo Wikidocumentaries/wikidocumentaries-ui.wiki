@@ -4,4 +4,4 @@ Wikidocumentaries is a wiki for writing history for every historian: amateur his
 
 <a href="http://wikidocumentaries-demo.wmflabs.org/">Click here to enter the Wikidocumentaries website!</a>
 
-These pages display the design documentation. Use the navigation at the bottom of the page if you wish to follow or contribute to the project. The documentation is being transferred from https://wikidocumentaries.wmcloud.org/. Vote and propose features in the [feature poll](http://www.allourideas.org/wikidocumentaries)
+These pages display the design documentation. Use the navigation at the bottom of the page if you wish to follow or contribute to the project. The documentation is being transferred from https://wikidocumentaries.wmcloud.org/ and it's a work in progress. Vote and propose features in the [feature poll](http://www.allourideas.org/wikidocumentaries)
