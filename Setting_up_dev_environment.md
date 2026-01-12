@@ -1,11 +1,12 @@
-Set up local development environment
-Download Node.js and npm at https://nodejs.org/en/download/. You need at least Node version 7.6 because Wikidocumentaries uses Async, which in only supported since that version (https://www.infoq.com/news/2017/02/node-76-async-await).
-Clone the repositories from GitHub to your local hard drive
-https://github.com/Wikidocumentaries/wikidocumentaries-ui
-https://github.com/Wikidocumentaries/wikidocumentaries-api
-Build setup: wikidocumentaries-ui
-See https://github.com/Wikidocumentaries/wikidocumentaries-ui
+## Set up local development environment
+* **Download** Node.js and npm at https://nodejs.org/en/download/. You need at least Node version 7.6 because Wikidocumentaries uses Async, which in only supported since that version (https://www.infoq.com/news/2017/02/node-76-async-await).
+* **Clone** the repositories from GitHub to your local hard drive
+> * https://github.com/Wikidocumentaries/wikidocumentaries-ui
+> * https://github.com/Wikidocumentaries/wikidocumentaries-api
 
+## Build setup: wikidocumentaries-ui
+* See https://github.com/Wikidocumentaries/wikidocumentaries-ui
+```
 # install dependencies
 npm install
 
@@ -27,6 +28,8 @@ npm run unit
 
 # run all tests
 npm test
+```
+
 Set environment variables. There are three environment variables to define. You can ask for them in the developer Slack or mail susanna.anas@gmail.com. In a Mac (bash) you can define them like this:
 export WIKIDOCUMENTARIES_API_USER_AGENT=<email address>
 export FLICKR_KEY=<flickr key>
