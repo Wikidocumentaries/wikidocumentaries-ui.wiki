@@ -5,13 +5,3 @@ Wikidocumentaries is a wiki for writing history for every historian: amateur his
 <a href="http://wikidocumentaries-demo.wmflabs.org/">Click here to enter the Wikidocumentaries website!</a>
 
 These pages display the design documentation. Follow <b><a href="#Navigation">navigation</a></b> at the bottom of the page if you wish to follow or contribute to the project. Vote and propose features in the [feature poll](http://www.allourideas.org/wikidocumentaries)
-
-<h2><span class="mw-headline" id="Mockup">Mockup</span></h2>
-<p>If the links don't work it's because it's an image! Scroll down to the bottom of the page for menu.
-</p>
-<div class="MediaTransformError" style="width: 1000px; height: 0px; display:inline-block;">Error creating thumbnail: Unable to save thumbnail to destination</div> 
-<p><br>
-<br style="clear: both">
-</p>
-<h2><span class="mw-headline" id="Navigation">Navigation</span></h2>
-</div>
