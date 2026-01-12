@@ -27,7 +27,7 @@ If the links don't work it's because it's an image! Scroll down to the bottom of
 <h2><span class="mw-headline" id="Navigation">Navigation</span></h2>
 <table style="width: 100%;">
 <tbody><tr>
-<td style="width: 17%;"><b><a href="/wiki/About" title="About">About</a></b>
+<td style="width: 17%;"><b><a href="About" title="About">About</a></b>
 </td>
 <td style="width: 17%;"><b><a href="/wiki/Technology" title="Technology">Technology</a></b>
 </td>
