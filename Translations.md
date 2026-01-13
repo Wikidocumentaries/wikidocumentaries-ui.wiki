@@ -48,13 +48,13 @@ The desired display language is based on the following fallback chain.
 ## Article
 * The article is primarily displayed in the UI language
 * If the article does not exist in the UI language
-* a message to select another language is displayed.
-* Alternatively, the article can be displayed in the best available language option of the language fallback chain.
-* It is possible to create article generators that create stub articles from recorded facts.
+   1. a message to select another language is displayed.
+   1. Alternatively, the article can be displayed in the best available language option of the language fallback chain.
+   1. It is possible to create article generators that create stub articles from recorded facts.
 * The article language menu displays a list of available article languages. The list is scrollable and displays all available languages in the following order.
-* Available languages in the order of the user-defined language fallback chain. The fallback chain is initially a hard-coded list of languages. Later on, the user may construct this list.
-* English
-* Any language ordered by...
+   1. Available languages in the order of the user-defined language fallback chain. The fallback chain is initially a hard-coded list of languages. Later on, the user may construct this list.
+   1. English
+   1. Any language ordered by...
 * The menu is created in [ArticleLanguageMenu.vue](https://github.com/Wikidocumentaries/wikidocumentaries-ui/blob/master/src/components/menu/ArticleLanguageMenu.vue).
 
 ## Search conditions
@@ -62,12 +62,12 @@ See also other search conditions in the [Images](https://wikidocumentaries.wmclo
 
 * The topic title is used to search for images
 * Additional labels in different languages, properties and aliases may be used also
-* Labels and aliases in primary languages
-* Also use values of name properties if available.
+   * Labels and aliases in primary languages
+   * Also use values of name properties if available.
 * The primary language for the search term is chosen based on
-* API service's preferred language(s)
-* Topic's original language (how is this reasoned?)
-* English
+   * API service's preferred language(s)
+   * Topic's original language (how is this reasoned?)
+   * English
 
 # Top language-related issues to fix
 * RTL support in the UI, T255530
