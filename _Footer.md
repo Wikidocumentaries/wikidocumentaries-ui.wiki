@@ -69,11 +69,9 @@
 </p><p><a href="Infobox" title="Infobox">Infobox</a>
 </p><p><a href="Map" title="Map">Map</a>
 </p><p><u>Module ideas</u>
-</p><p><a href="/w/index.php?title=Audio/Video&amp;action=edit&amp;redlink=1" class="new" title="Audio/Video (page does not exist)">Audio/Video</a>
 </p><p><a href="Bibliography" title="Bibliography">Bibliography</a>
 </p><p><a href="Correspondence" title="Correspondence">Correspondence</a>
 </p><p><a href="Discussion" title="Discussion">Discussion</a>
-</p><p><a href="/w/index.php?title=Graph&amp;action=edit&amp;redlink=1" class="new" title="Graph (page does not exist)">Graph</a>
 </p><p><a href="Name" title="Name">Name</a>
 </p><p><a href="Newspaper_articles" title="Newspaper articles">Newspaper articles</a>
 </p><p><a href="Testimonials" title="Testimonials">Testimonials</a>
@@ -83,16 +81,11 @@
 </p><p><a href="3D" title="3D">3D</a>
 </p>
 </td>
-<td><a href="/w/index.php?title=Visual_editor&amp;action=edit&amp;redlink=1" class="new" title="Visual editor (page does not exist)">Visual editor</a>
-<p><a href="/w/index.php?title=Query_tool&amp;action=edit&amp;redlink=1" class="new" title="Query tool (page does not exist)">Query tool</a>
-</p><p><a href="/w/index.php?title=QuickStatements&amp;action=edit&amp;redlink=1" class="new" title="QuickStatements (page does not exist)">QuickStatements</a>
-</p><p><a href="/w/index.php?title=Open_Refine&amp;action=edit&amp;redlink=1" class="new" title="Open Refine (page does not exist)">Open Refine</a>
-</p><p><a href="Creating_topics" title="Creating topics">Creating topics</a>
+<td><p><a href="Creating_topics" title="Creating topics">Creating topics</a>
 </p><p><a href="Uploading_images" title="Uploading images">Uploading images</a>
 </p><p><a href="Geolocating_tool" title="Geolocating tool">Geolocating tool</a>
 </p><p><a href="Metadata_editor" title="Metadata editor">Metadata editor</a>
 </p><p><a href="Rectifying_maps" title="Rectifying maps">Rectifying maps</a>
-</p><p><a href="/w/index.php?title=Transcription&amp;action=edit&amp;redlink=1" class="new" title="Transcription (page does not exist)">Transcription</a>
 </p><p><a href="Annotation_tool" title="Annotation tool">Annotation tool</a>
 </p>
 </td>
